@@ -1,0 +1,9 @@
+/.htaccess
+/.obsidian
+/.trash
+/GIT
+.obsidian/workspace*
+.obsidian/cache/
+.trash/
+.DS_Store
+Thumbs.db
