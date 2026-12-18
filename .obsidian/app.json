@@ -1,5 +1,7 @@
 {
   "readableLineLength": false,
   "alwaysUpdateLinks": true,
-  "attachmentFolderPath": "_Изображения_"
+  "attachmentFolderPath": "_Изображения_",
+  "promptDelete": true,
+  "trashOption": "none"
 }
