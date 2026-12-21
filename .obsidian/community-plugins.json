@@ -1,8 +1,9 @@
 [
   "obsidian-git",
-  "editing-toolbar",
-  "named-links",
-  "flexplorer",
   "automatic-table-of-contents",
-  "obsidian-languagetool-plugin"
+  "named-links",
+  "onec-syntax-highlight",
+  "obsidian-languagetool-plugin",
+  "flexplorer",
+  "editing-toolbar"
 ]
