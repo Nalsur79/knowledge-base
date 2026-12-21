@@ -1,5 +1,10 @@
 {
   "showRibbon": false,
   "accentColor": "",
-  "cssTheme": ""
+  "cssTheme": "",
+  "nativeMenus": false,
+  "enabledCssSnippets": [
+    "space-between-paragraphs",
+    "width"
+  ]
 }
