@@ -3,5 +3,6 @@
   "alwaysUpdateLinks": true,
   "attachmentFolderPath": "_Изображения_",
   "promptDelete": true,
-  "trashOption": "none"
+  "trashOption": "none",
+  "strictLineBreaks": true
 }
