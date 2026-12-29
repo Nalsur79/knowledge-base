@@ -6,5 +6,6 @@
   "flexplorer",
   "editing-toolbar",
   "sfb-open-in-new-tab",
-  "onec-syntax-highlight"
+  "onec-syntax-highlight",
+  "breadcrumbs"
 ]
