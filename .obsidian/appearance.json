@@ -4,7 +4,6 @@
   "cssTheme": "Sandstorm",
   "nativeMenus": false,
   "enabledCssSnippets": [
-    "space-between-paragraphs",
     "width"
   ],
   "theme": "system",

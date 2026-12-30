@@ -1,6 +1,6 @@
 /* красная строка и расстояние после абзаца */
 .markdown-source-view.mod-cm6 .cm-line:not(.HyperMD-header):not(.HyperMD-list-line) {
-  text-indent: 1em;
+  text-indent: 0.5em;
   padding-bottom: 0.5em; /* расстояние между абзацами, подберите сами */
 }
 .markdown-preview-view p {
