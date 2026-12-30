@@ -4,7 +4,8 @@
   "cssTheme": "Sandstorm",
   "nativeMenus": false,
   "enabledCssSnippets": [
-    "width"
+    "width",
+    "space-between-paragraphs"
   ],
   "theme": "system",
   "baseFontSizeAction": true
